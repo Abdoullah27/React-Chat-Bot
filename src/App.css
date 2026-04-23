@@ -1,0 +1,79 @@
+ .all-container {
+   max-width: 800px;
+   margin-left: auto;
+   margin-right: auto;
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+ }
+
+
+
+ .chat-container {
+   padding: 20px;
+   overflow-y: auto;
+   scrollbar-width: none;
+   flex-grow: 1;
+
+   margin-bottom: 40px;
+ }
+
+ #chat-container {
+   margin-top: 20px;
+ }
+
+ .user-message {
+   display: flex;
+   justify-content: flex-end;
+   border-radius: 20px;
+   margin-bottom: 10px;
+ }
+
+ .bot-message {
+   display: flex;
+   justify-content: start;
+   text-align: left;
+   border-radius: 20px;
+   margin-bottom: 10px;
+ }
+
+ .user-text {
+   margin-right: 15px;
+   margin-bottom: 20px;
+   background-color: #ededed;
+   padding: 15px 20px;
+   border-radius: 10px;
+   max-width: 300px;
+ }
+
+ .bot-text {
+   background-color: #ededed;
+   margin-left: 15px;
+   margin-bottom: 20px;
+   padding: 15px 20px;
+   border-radius: 10px;
+   max-width: 300px;
+ }
+
+ .image {
+   width: 45px;
+   height: 45px
+ }
+
+ .developer {
+   text-align: center;
+   margin-top: 20px;
+   font-size: 15px;
+   color: #acacac;
+ }
+
+ .name {
+   color: #f6d4d4;
+   font-weight: bold;
+ }
+
+ @media (max-width: 768px) {
+   .input-container {
+     padding: 0 15px;
+   }
+ }
